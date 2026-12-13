@@ -1,0 +1,7 @@
+build/
+build-unit/
+dist/
+*.ppm
+.DS_Store
+**/.DS_Store
+build.log
